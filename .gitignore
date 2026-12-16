@@ -1,0 +1,10 @@
+*-backups/
+*.kicad_prl
+fp-info-cache
+*.bak
+*.bck
+*.lck
+_autosave-*
+*-rescue.*
+*.tmp
+*.net
