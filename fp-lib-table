@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "SG19232B_Footprints") (type "KiCad") (uri "${KIPRJMOD}/SG19232B_Footprints.pretty") (options "") (descr ""))
+)
